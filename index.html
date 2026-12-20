@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d0b">
+<title>Donat Shops — O‘yinlar uchun donat</title>
+<style>
+:root{--bg:#080c0a;--panel:#111915;--panel2:#17221b;--green:#20d879;--muted:#9baaa1;--line:#26352c;--white:#f4fff8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123321 0,transparent 38%),var(--bg);color:var(--white);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 18px}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #1d2b22}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:19px}.logo{width:38px;height:38px;border-radius:12px;background:var(--green);color:#06130b;display:grid;place-items:center;font-weight:950}
+nav{display:flex;gap:22px;color:#c3d1c8;font-size:14px}.navbtn,.primary{background:var(--green);color:#06130b;border:0;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer}
+.hero{padding:64px 0 42px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.eyebrow{color:var(--green);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.02;letter-spacing:-.04em;margin:14px 0}
+h1 span{color:var(--green)}.hero p{max-width:550px;color:var(--muted);font-size:17px}
+.hero-card{border:1px solid #284333;background:linear-gradient(145deg,#16271c,#0d1510);border-radius:24px;padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+.gem{font-size:58px}.hero-card strong{font-size:22px}.hero-card small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
+input,select{background:#101813;color:var(--white);border:1px solid var(--line);border-radius:11px;padding:12px 14px;outline:none}
+input{flex:1;min-width:180px}select{min-width:150px}
+.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:28px 0 14px}
+h2{font-size:25px;margin:0}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{background:linear-gradient(150deg,#141e18,#0f1511);border:1px solid var(--line);border-radius:17px;padding:17px;display:flex;flex-direction:column;min-height:170px}
+.cardtop{display:flex;align-items:center;gap:12px}.gameicon{width:45px;height:45px;border-radius:13px;background:#1e3025;display:grid;place-items:center;font-size:23px}
+.card h3{margin:0;font-size:16px}.card p{margin:5px 0 16px;color:var(--muted);font-size:13px}
+.cardbottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:850;color:var(--green);font-size:14px}.add{border:1px solid #376047;background:#173323;color:#baffd2;border-radius:10px;padding:9px 12px;cursor:pointer;font-weight:750}
+.cart{margin:28px 0 50px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px}
+.cartrow{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}
+.carttotal{display:flex;justify-content:space-between;padding:16px 0;font-size:18px;font-weight:850}
+.empty{padding:18px 0;color:var(--muted)}.foot{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}
+.notice{background:#18251c;border:1px solid #31533b;border-radius:12px;padding:13px;color:#c9e9d3;font-size:13px;margin-top:14px}
+@media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;padding:42px 0 25px}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.hero-card{min-height:160px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#"><span class="logo">DSh</span> Donat Shops</a>
+  <nav><a href="#catalog">Do‘kon</a><a href="#cart">Savatcha</a><a href="#contact">Aloqa</a></nav>
+  <a class="navbtn" href="#catalog">Xarid qilish</a>
+</header>
+<main class="wrap">
+<section class="hero">
+ <div><div class="eyebrow">Tezkor • Qulay • Ishonchli</div><h1>O‘yinlar uchun<br><span>donat</span> bir joyda.</h1>
+ <p>Donat Shops katalogidan kerakli o‘yin yoki xizmatni tanlang. Paketlar va narxlar so‘mda ko‘rsatilgan.</p>
+ <a class="navbtn" href="#catalog">Katalogni ko‘rish ↘</a></div>
+ <div class="hero-card"><div class="gem">💎</div><div><strong>Donat Shops</strong><br><small>Gaming top-up store</small></div></div>
+</section>
+<section id="catalog">
+ <div class="sectionhead"><div><div class="eyebrow">Katalog</div><h2>O‘yin va xizmatlar</h2></div><span class="muted" id="count"></span></div>
+ <div class="toolbar"><input id="search" placeholder="O‘yin yoki xizmatni qidirish…"><select id="sort"><option value="default">Tartiblash</option><option value="az">A–Z</option></select></div>
+ <div class="grid" id="products"></div>
+</section>
+<section class="cart" id="cart"><div class="sectionhead"><h2>🛒 Savatcha</h2><button class="add" id="clear">Tozalash</button></div><div id="cartitems" class="empty">Savatcha hozircha bo‘sh.</div><div class="carttotal"><span>Jami</span><span id="total">0 so‘m</span></div>
+ <button class="primary" id="order">Telegram orqali murojaat qilish</button>
+ <div class="notice">Sayt GitHub Pages uchun statik katalogdir. Buyurtma, balans va to‘lovni haqiqiy qayta ishlash uchun alohida himoyalangan Python/API serveri kerak. Bu sahifada karta yoki API kalitlari saqlanmaydi.</div>
+</section>
+<section id="contact" class="foot">Savol va yordam: <a href="https://t.me/zholdasbaev17" target="_blank" rel="noopener">@zholdasbaev17</a><br>© <span id="year"></span> Donat Shops</section>
+</main>
+<script>
+const games=[
+["🇺🇿","Free Fire (CIS)","100–5600 Olmos","ffc",[[100,12000],[310,36000],[520,60000],[1060,120000],[2180,240000],[5600,600000]]],
+["🇵🇱","Free Fire","100–2180 Olmos","ffp",[[100,13000],[310,39000],[520,65000],[1060,130000],[2180,260000]]],
+["⭐","Telegram Premium","1–12 oy","tgp",[[1,60000],[3,160000],[6,290000],[12,500000]]],
+["🎁","Telegram Gifts & Stars","50–1000 Stars","tgs",[[50,9500],[100,19000],[250,47500],[500,95000],[1000,190000]]],
+["🪖","PUBG Mobile","60–3850 UC","pubg",[[60,15000],[325,75000],[660,150000],[1800,375000],[3850,750000]]],
+["💠","Mobile Legends","86–878 Olmos","ml",[[86,20000],[172,40000],[257,60000],[429,100000],[878,200000]]],
+["🧱","Roblox","400–4500 Robux","rb",[[400,70000],[800,135000],[1700,270000],[4500,680000]]],
+["🎵","TikTok","70–1400 Tanga","tt",[[70,16000],[350,78000],[700,155000],[1400,310000]]],
+["⚽","DLS","500–2600 Coin","dls",[[500,20000],[1200,45000],[2600,90000]]],
+["🔫","Standoff 2","100–2500 Gold","so",[[100,14000],[500,65000],[1000,125000],[2500,300000]]],
+["⚽","eFootball Android","130–1040 Coin","efa",[[130,25000],[300,55000],[550,100000],[1040,190000]]],
+["⚽","eFootball iPhone","130–1040 Coin","efi",[[130,28000],[300,60000],[550,110000],[1040,205000]]],
+["🎯","Garand Mobile","100–2500 Donat","gm",[[100,15000],[500,70000],[1000,135000],[2500,330000]]],
+["🔥","Free Fire Level Up","20–70 Level","ffl",[[20,25000],[40,50000],[60,75000],[70,90000]]]
+];
+let cart=[];
+const money=n=>new Intl.NumberFormat("uz-UZ").format(n)+" so‘m";
+function render(){
+ const term=document.getElementById("search").value.toLowerCase();
+ let list=games.filter(g=>g[1].toLowerCase().includes(term));
+ if(document.getElementById("sort").value==="az")list.sort((a,b)=>a[1].localeCompare(b[1]));
+ document.getElementById("count").textContent=list.length+" ta xizmat";
+ document.getElementById("products").innerHTML=list.map(g=>`<article class="card"><div class="cardtop"><div class="gameicon">${g[0]}</div><div><h3>${g[1]}</h3><p>${g[2]}</p></div></div><div class="cardbottom"><span class="price">${money(Math.min(...g[4].map(p=>p[1]))) dan</span><button class="add" data-id="${g[3]}">Paketlar</button></div></article>`).join("");
+ document.querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>choose(b.dataset.id));
+}
+function choose(id){
+ const g=games.find(x=>x[3]===id);
+ const menu=g[4].map((p,i)=>`${i+1}. ${p[0]} — ${money(p[1])}`).join("\n");
+ const answer=prompt(g[1]+" paketini tanlang:\n"+menu+"\n\nPaket raqamini kiriting:");
+ const n=Number(answer);if(!Number.isInteger(n)||n<1||n>g[4].length)return;
+ const p=g[4][n-1];cart.push({name:g[1],label:p[0],price:p[1]});renderCart();
+}
+function renderCart(){
+ const el=document.getElementById("cartitems");
+ el.innerHTML=cart.length?cart.map((x,i)=>`<div class="cartrow"><span>${x.name} · ${x.label}</span><span>${money(x.price)} <button class="add" data-remove="${i}">×</button></span></div>`).join(""):"Savatcha hozircha bo‘sh.";
+ document.querySelectorAll("[data-remove]").forEach(b=>b.onclick=()=>{cart.splice(Number(b.dataset.remove),1);renderCart()});
+ document.getElementById("total").textContent=money(cart.reduce((s,x)=>s+x.price,0));
+}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("sort").addEventListener("change",render);
+document.getElementById("clear").onclick=()=>{cart=[];renderCart()};
+document.getElementById("order").onclick=()=>{
+ if(!cart.length){alert("Avval katalogdan paket tanlang.");return;}
+ const msg="Assalomu alaykum! Donat Shops saytidan buyurtma bermoqchiman:\n"+cart.map(x=>`• ${x.name} — ${x.label}: ${money(x.price)}`).join("\n")+"\nJami: "+money(cart.reduce((s,x)=>s+x.price,0));
+ location.href="https://t.me/zholdasbaev17?text="+encodeURIComponent(msg);
+};
+document.getElementById("year").textContent=new Date().getFullYear();
+render();renderCart();
+</script>
+</body></html>
